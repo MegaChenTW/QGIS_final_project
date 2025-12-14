@@ -1,0 +1,4283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>充電站.kml</name>
+	<Schema name="%E5%85%85%E9%9B%BB%E7%AB%99" id="S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+		<SimpleField type="string" name="Seq"><displayName>&lt;b&gt;Seq&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="string" name="類別"><displayName>&lt;b&gt;類別&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="string" name="設置地點"><displayName>&lt;b&gt;設置地點&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="string" name="設置地址"><displayName>&lt;b&gt;設置地址&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="string" name="行政區"><displayName>&lt;b&gt;行政區&lt;/b&gt;</displayName>
+</SimpleField>
+	</Schema>
+	<Style id="hlightPointStyle">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle_highlight.png</href>
+			</Icon>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>Seq</b></td><td>$[%E5%85%85%E9%9B%BB%E7%AB%99/Seq]</td></tr>
+  <tr><td><b>類別</b></td><td>$[%E5%85%85%E9%9B%BB%E7%AB%99/類別]</td></tr>
+  <tr><td><b>設置地點</b></td><td>$[%E5%85%85%E9%9B%BB%E7%AB%99/設置地點]</td></tr>
+  <tr><td><b>設置地址</b></td><td>$[%E5%85%85%E9%9B%BB%E7%AB%99/設置地址]</td></tr>
+  <tr><td><b>行政區</b></td><td>$[%E5%85%85%E9%9B%BB%E7%AB%99/行政區]</td></tr>
+</table>
+]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+			</Icon>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>Seq</b></td><td>$[%E5%85%85%E9%9B%BB%E7%AB%99/Seq]</td></tr>
+  <tr><td><b>類別</b></td><td>$[%E5%85%85%E9%9B%BB%E7%AB%99/類別]</td></tr>
+  <tr><td><b>設置地點</b></td><td>$[%E5%85%85%E9%9B%BB%E7%AB%99/設置地點]</td></tr>
+  <tr><td><b>設置地址</b></td><td>$[%E5%85%85%E9%9B%BB%E7%AB%99/設置地址]</td></tr>
+  <tr><td><b>行政區</b></td><td>$[%E5%85%85%E9%9B%BB%E7%AB%99/行政區]</td></tr>
+</table>
+]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="pointStyleMap">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Folder id="layer 0">
+		<name>充電站</name>
+		<open>1</open>
+		<Placemark>
+			<name>新興區公所</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">1</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">新興區公所</SimpleData>
+					<SimpleData name="設置地址">高雄市新興區中正三路34號1樓</SimpleData>
+					<SimpleData name="行政區">新興區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<gx:balloonVisibility>1</gx:balloonVisibility>
+			<Point>
+				<coordinates>120.4074039,22.78855909999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>高雄市民權停車場</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">2</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">高雄市民權停車場</SimpleData>
+					<SimpleData name="設置地址">高雄市新興區民權一路221號</SimpleData>
+					<SimpleData name="行政區">新興區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.311458,22.6236472,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>為鑫機車行</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">3</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">為鑫機車行</SimpleData>
+					<SimpleData name="設置地址">高雄市新興區民族二路126號</SimpleData>
+					<SimpleData name="行政區">新興區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3139697,22.63492280000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>億昌機車行</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">4</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">億昌機車行</SimpleData>
+					<SimpleData name="設置地址">高雄市新興區文昌里16鄰和平一路269號</SimpleData>
+					<SimpleData name="行政區">新興區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3314682,22.63837589999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>紫銧電動車(加盟店)</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">5</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">紫銧電動車(加盟店)</SimpleData>
+					<SimpleData name="設置地址">高雄市新興區開封路124-1號</SimpleData>
+					<SimpleData name="行政區">新興區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3118519,22.63263450000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>高雄市立大同醫院</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">6</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">高雄市立大同醫院</SimpleData>
+					<SimpleData name="設置地址">高雄市前金區中華三路68號</SimpleData>
+					<SimpleData name="行政區">前金區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2972396,22.62703559999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>練習曲單車精品館(聯宏電動車)</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">7</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">練習曲單車精品館(聯宏電動車)</SimpleData>
+					<SimpleData name="設置地址">高雄市前金區成功一路311號</SimpleData>
+					<SimpleData name="行政區">前金區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.294182,22.62284399999997,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>阮綜合醫院</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">8</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">阮綜合醫院</SimpleData>
+					<SimpleData name="設置地址">高雄市苓雅區成功一路162號</SimpleData>
+					<SimpleData name="行政區">苓雅區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.298321,22.61574210000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>高雄市立凱旋醫院</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">9</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">高雄市立凱旋醫院</SimpleData>
+					<SimpleData name="設置地址">高雄市苓雅區凱旋二路130號</SimpleData>
+					<SimpleData name="行政區">苓雅區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.32457,22.62519669999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>特力屋大順店</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">10</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">特力屋大順店</SimpleData>
+					<SimpleData name="設置地址">高雄市苓雅區武廟路218號</SimpleData>
+					<SimpleData name="行政區">苓雅區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3241018,22.63180610000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>紫銧電動車總店</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">11</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">紫銧電動車總店</SimpleData>
+					<SimpleData name="設置地址">高雄市苓雅區武廟路131號</SimpleData>
+					<SimpleData name="行政區">苓雅區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3270835,22.63098279999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>家樂福購物中心-愛河店</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">12</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">家樂福購物中心-愛河店</SimpleData>
+					<SimpleData name="設置地址">高雄市三民區河東路356號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2860082,22.63372290000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>大樂股份有限公司</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">13</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">大樂股份有限公司</SimpleData>
+					<SimpleData name="設置地址">高雄市三民區民族一路463號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3150812,22.65905109999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>高雄高級中學</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">14</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">高雄高級中學</SimpleData>
+					<SimpleData name="設置地址">高雄市三民區建國三路50號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2981408,22.6387562,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>育英醫護管理專科學校</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">15</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">育英醫護管理專科學校</SimpleData>
+					<SimpleData name="設置地址">高雄市三民區大昌二路420巷15號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3332807,22.65006909999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>躍揚車業行</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">16</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">躍揚車業行</SimpleData>
+					<SimpleData name="設置地址">高雄市三民區熱河二街20號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.301891,22.64418300000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>勝翔電動車</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">17</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">勝翔電動車</SimpleData>
+					<SimpleData name="設置地址">高雄市三民區民族一路35號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3138378,22.64149109999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>湖立方大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">18</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">湖立方大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市三民區文揚路95號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3476245,22.6448093,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>百達翡翠大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">19</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">百達翡翠大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市三民區建興路419巷1號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3211394,22.64774890000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>百達翡翠大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">20</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">百達翡翠大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市三民區建興路419巷15號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3211914,22.64776840000003,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>百達翡翠大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">21</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">百達翡翠大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市三民區建興路419巷21號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3211339,22.64715580000003,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>當代五合院大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">22</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">當代五合院大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市三民區建元路9巷7號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.318129,22.64767799999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>京城世界二期大廈</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">23</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">京城世界二期大廈</SimpleData>
+					<SimpleData name="設置地址">高雄市三民區裕誠路62號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3145519,22.66395090000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>弘揚大第</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">24</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">弘揚大第</SimpleData>
+					<SimpleData name="設置地址">高雄市三民區民族一路543巷25號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3153071,22.66640939999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>私立高苑科技大學</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">25</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">私立高苑科技大學</SimpleData>
+					<SimpleData name="設置地址">高雄市路竹區中山路1821號</SimpleData>
+					<SimpleData name="行政區">路竹區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2664771,22.8407996,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>竹輪車業行</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">26</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">竹輪車業行</SimpleData>
+					<SimpleData name="設置地址">高雄市路竹區中正路3號</SimpleData>
+					<SimpleData name="行政區">路竹區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2607895,22.8575132,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>經濟部加工出口區管理處環保站</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">27</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">經濟部加工出口區管理處環保站</SimpleData>
+					<SimpleData name="設置地址">高雄市楠梓區楠梓加工區經一路50號</SimpleData>
+					<SimpleData name="行政區">楠梓區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3091365,22.72434030000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>國立高雄第一科技大學</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">28</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">國立高雄第一科技大學</SimpleData>
+					<SimpleData name="設置地址">高雄市楠梓區卓越路2號</SimpleData>
+					<SimpleData name="行政區">楠梓區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3295308,22.75208690000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>輕鬆騎電能車</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">29</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">輕鬆騎電能車</SimpleData>
+					<SimpleData name="設置地址">高雄市楠梓區軍校路751之5號</SimpleData>
+					<SimpleData name="行政區">楠梓區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2926374,22.7093863,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>翠屏里活動中心</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">30</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">翠屏里活動中心</SimpleData>
+					<SimpleData name="設置地址">高雄市楠梓區德惠路55號</SimpleData>
+					<SimpleData name="行政區">楠梓區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3021281,22.7266695,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>仁昌里活動中心</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">31</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">仁昌里活動中心</SimpleData>
+					<SimpleData name="設置地址">高雄市楠梓區壽豐路461號</SimpleData>
+					<SimpleData name="行政區">楠梓區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.294853,22.72436200000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>居悅大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">32</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">居悅大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市楠梓區藍昌路360巷56號</SimpleData>
+					<SimpleData name="行政區">楠梓區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2923544,22.72249310000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>佛羅里達大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">33</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">佛羅里達大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市楠梓區德民路22號</SimpleData>
+					<SimpleData name="行政區">楠梓區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.318279,22.73256399999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>加昌一期大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">34</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">加昌一期大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市楠梓區秀群路521號</SimpleData>
+					<SimpleData name="行政區">楠梓區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.298959,22.7174615,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>交響苑大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">35</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">交響苑大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市楠梓區楠裕街28號</SimpleData>
+					<SimpleData name="行政區">楠梓區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3312164,22.73220699999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>私立東方技術學院</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">36</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">私立東方技術學院</SimpleData>
+					<SimpleData name="設置地址">高雄市湖內區中山路一段301巷61號</SimpleData>
+					<SimpleData name="行政區">湖內區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2464721,22.8809916,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>高雄市立空中大學</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">37</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">高雄市立空中大學</SimpleData>
+					<SimpleData name="設置地址">高雄市小港區大業北路436號</SimpleData>
+					<SimpleData name="行政區">小港區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3456054,22.5663257,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>南區資源回收廠</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">38</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">南區資源回收廠</SimpleData>
+					<SimpleData name="設置地址">高雄市小港區北林路6號</SimpleData>
+					<SimpleData name="行政區">小港區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3759738,22.55014879999997,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>小港高級中學</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">39</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">小港高級中學</SimpleData>
+					<SimpleData name="設置地址">高雄市小港區學府路117號</SimpleData>
+					<SimpleData name="行政區">小港區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.358136,22.56551920000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>高雄市立小港醫院</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">40</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">高雄市立小港醫院</SimpleData>
+					<SimpleData name="設置地址">高雄市小港區山明路482號</SimpleData>
+					<SimpleData name="行政區">小港區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3635476,22.56766559999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>高鳳工家職業學校</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">41</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">高鳳工家職業學校</SimpleData>
+					<SimpleData name="設置地址">高雄市小港區松崗路119號</SimpleData>
+					<SimpleData name="行政區">小港區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3765169,22.57637049999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>力王電動車業</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">42</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">力王電動車業</SimpleData>
+					<SimpleData name="設置地址">高雄市小港區沿海一路15號</SimpleData>
+					<SimpleData name="行政區">小港區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.34876,22.56977200000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>特力屋鳳山店</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">43</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">特力屋鳳山店</SimpleData>
+					<SimpleData name="設置地址">高雄市鳳山區老爺里瑞隆東路99號</SimpleData>
+					<SimpleData name="行政區">鳳山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3431546,22.60605709999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>鳳山高級商工職業學校</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">44</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">鳳山高級商工職業學校</SimpleData>
+					<SimpleData name="設置地址">高雄市鳳山區文衡路51號</SimpleData>
+					<SimpleData name="行政區">鳳山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3580054,22.63408729999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>必翔電動車行</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">45</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">必翔電動車行</SimpleData>
+					<SimpleData name="設置地址">高雄市鳳山區經武路63號</SimpleData>
+					<SimpleData name="行政區">鳳山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3621389,22.62721339999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>老爺里活動中心</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">46</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">老爺里活動中心</SimpleData>
+					<SimpleData name="設置地址">高雄市鳳山區興隆街42號</SimpleData>
+					<SimpleData name="行政區">鳳山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3435993,22.60556980000003,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>隆升機車行</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">47</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">隆升機車行</SimpleData>
+					<SimpleData name="設置地址">高雄市鳳山區文化西路162號</SimpleData>
+					<SimpleData name="行政區">鳳山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3461957,22.6352719,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>青年市一期</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">48</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">青年市一期</SimpleData>
+					<SimpleData name="設置地址">高雄市鳳山區文中街260巷1號</SimpleData>
+					<SimpleData name="行政區">鳳山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3519704,22.64200290000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>緯城大三園大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">49</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">緯城大三園大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市鳳山區杭州西街108號</SimpleData>
+					<SimpleData name="行政區">鳳山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.373962,22.620018,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>陽光西班牙大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">50</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">陽光西班牙大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市鳳山區和德街59號</SimpleData>
+					<SimpleData name="行政區">鳳山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3613183,22.61978169999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>陽光西班牙大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">51</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">陽光西班牙大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市鳳山區和德街31號</SimpleData>
+					<SimpleData name="行政區">鳳山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.361007,22.61981059999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>茄萣區公所</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">52</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">茄萣區公所</SimpleData>
+					<SimpleData name="設置地址">高雄市茄萣區濱海路四段27號</SimpleData>
+					<SimpleData name="行政區">茄萣區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.1825339,22.90672010000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>左營高中</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">53</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">左營高中</SimpleData>
+					<SimpleData name="設置地址">高雄市左營區 81344 海功路55號</SimpleData>
+					<SimpleData name="行政區">左營區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2965187,22.69259410000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>漢神巨蛋購物廣場</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">54</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">漢神巨蛋購物廣場</SimpleData>
+					<SimpleData name="設置地址">高雄市左營區博愛二路777號</SimpleData>
+					<SimpleData name="行政區">左營區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3029782,22.66995720000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>國軍左營醫院</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">55</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">國軍左營醫院</SimpleData>
+					<SimpleData name="設置地址">高雄市左營區軍校路553號</SimpleData>
+					<SimpleData name="行政區">左營區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2896163,22.70158910000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>京城之星大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">56</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">京城之星大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市左營區明華一路283號</SimpleData>
+					<SimpleData name="行政區">左營區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3037729,22.66246869999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>京城之星大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">57</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">京城之星大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市左營區明華一路275號</SimpleData>
+					<SimpleData name="行政區">左營區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3045327,22.66281470000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>喜悅大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">58</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">喜悅大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市左營區文學路675號</SimpleData>
+					<SimpleData name="行政區">左營區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3199917,22.68884280000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>喜悅大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">59</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">喜悅大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市左營區文學路681號</SimpleData>
+					<SimpleData name="行政區">左營區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3196882,22.68890600000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>文川大廈</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">60</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">文川大廈</SimpleData>
+					<SimpleData name="設置地址">高雄市左營區文川路46號</SimpleData>
+					<SimpleData name="行政區">左營區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3079781,22.6803336,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>快樂弘揚大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">61</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">快樂弘揚大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市左營區重仁路251號</SimpleData>
+					<SimpleData name="行政區">左營區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.312869,22.69024999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>本然大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">62</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">本然大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市鼓山區南屏路561號</SimpleData>
+					<SimpleData name="行政區">鼓山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3003198,22.66300669999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>私立樹德科技大學</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">63</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">私立樹德科技大學</SimpleData>
+					<SimpleData name="設置地址">高雄市燕巢區橫山路59號</SimpleData>
+					<SimpleData name="行政區">燕巢區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3765214,22.76199439999997,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>私立義守大學(燕巢校區)</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">64</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">私立義守大學(燕巢校區)</SimpleData>
+					<SimpleData name="設置地址">高雄市燕巢區角宿里義大路8號</SimpleData>
+					<SimpleData name="行政區">燕巢區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3626469,22.76381839999997,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>私立和春技術學院</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">65</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">私立和春技術學院</SimpleData>
+					<SimpleData name="設置地址">高雄市大寮區琉球村農場路1-10號</SimpleData>
+					<SimpleData name="行政區">大寮區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.4291762,22.6178472,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>中山高級工商職業學校</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">66</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">中山高級工商職業學校</SimpleData>
+					<SimpleData name="設置地址">高雄市大寮區正氣路79號</SimpleData>
+					<SimpleData name="行政區">大寮區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.393087,22.5997424,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>旭冬車業</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">67</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">旭冬車業</SimpleData>
+					<SimpleData name="設置地址">高雄市大寮區鳳林三路205號</SimpleData>
+					<SimpleData name="行政區">大寮區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3999772,22.599154,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>好市多購物中心</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">68</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">好市多購物中心</SimpleData>
+					<SimpleData name="設置地址">高雄市鼓山區大順一路111號</SimpleData>
+					<SimpleData name="行政區">鼓山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3073322,22.65579840000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>國立中山大學</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">69</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">國立中山大學</SimpleData>
+					<SimpleData name="設置地址">高雄市鼓山區蓮海路70號</SimpleData>
+					<SimpleData name="行政區">鼓山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2655603,22.62668549999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>大榮高級中學</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">70</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">大榮高級中學</SimpleData>
+					<SimpleData name="設置地址">高雄市鼓山區大榮街1號</SimpleData>
+					<SimpleData name="行政區">鼓山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2804771,22.65282139999997,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>中山大學</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">71</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">中山大學</SimpleData>
+					<SimpleData name="設置地址">高雄市鼓山區蓮海路70號</SimpleData>
+					<SimpleData name="行政區">鼓山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2655603,22.62668549999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>美河峰大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">72</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">美河峰大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市鼓山區美術南二路12號</SimpleData>
+					<SimpleData name="行政區">鼓山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2847288,22.64992369999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>橘園大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">73</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">橘園大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市鼓山區美術東八街101號</SimpleData>
+					<SimpleData name="行政區">鼓山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2910473,22.65394519999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>米羅大廈</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">74</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">米羅大廈</SimpleData>
+					<SimpleData name="設置地址">高雄市鼓山區美術東八街82號</SimpleData>
+					<SimpleData name="行政區">鼓山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2913241,22.65343490000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>米羅大廈</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">75</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">米羅大廈</SimpleData>
+					<SimpleData name="設置地址">高雄市鼓山區美術東八街100號</SimpleData>
+					<SimpleData name="行政區">鼓山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.291391,22.653798,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>皇苑人文首馥大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">76</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">皇苑人文首馥大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市鼓山區神農路199號</SimpleData>
+					<SimpleData name="行政區">鼓山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2963833,22.6577131,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>采荷天大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">77</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">采荷天大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市鼓山區文忠路57號</SimpleData>
+					<SimpleData name="行政區">鼓山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3005288,22.66505230000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>仁武煙度檢測站</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">78</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">仁武煙度檢測站</SimpleData>
+					<SimpleData name="設置地址">高雄市仁武區仁安二巷102號</SimpleData>
+					<SimpleData name="行政區">仁武區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3725153,22.7004136,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>力達車業-橋頭店</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">79</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">力達車業-橋頭店</SimpleData>
+					<SimpleData name="設置地址">高雄市橋頭區橋頭路5號</SimpleData>
+					<SimpleData name="行政區">橋頭區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3099362,22.75980920000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>私立正修科技大學</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">80</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">私立正修科技大學</SimpleData>
+					<SimpleData name="設置地址">高雄市鳥松區澄清路840號</SimpleData>
+					<SimpleData name="行政區">鳥松區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3503968,22.6490235,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>高雄市政府環保局澄清辦公室</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">81</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">高雄市政府環保局澄清辦公室</SimpleData>
+					<SimpleData name="設置地址">高雄市鳥松區澄清路834號</SimpleData>
+					<SimpleData name="行政區">鳥松區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3487349,22.64975470000003,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>仁美里活動中心</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">82</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">仁美里活動中心</SimpleData>
+					<SimpleData name="設置地址">高雄市鳥松區美山路228號</SimpleData>
+					<SimpleData name="行政區">鳥松區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.393953,22.65340800000003,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>鳥松區公所</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">83</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">鳥松區公所</SimpleData>
+					<SimpleData name="設置地址">高雄市鳥松區中正路98號</SimpleData>
+					<SimpleData name="行政區">鳥松區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3645383,22.65990980000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>澄峰大廈</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">84</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">澄峰大廈</SimpleData>
+					<SimpleData name="設置地址">高雄市鳥松區明湖路1號</SimpleData>
+					<SimpleData name="行政區">鳥松區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3567472,22.6639213,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>好市多購物中心-中華店</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">85</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">好市多購物中心-中華店</SimpleData>
+					<SimpleData name="設置地址">高雄市前鎮區中華五路656號</SimpleData>
+					<SimpleData name="行政區">前鎮區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3066113,22.6036247,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>統一夢時代購物中心</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">86</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">統一夢時代購物中心</SimpleData>
+					<SimpleData name="設置地址">高雄市前鎮區中華五路789號</SimpleData>
+					<SimpleData name="行政區">前鎮區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3069717,22.59482939999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>瑞祥高級中學</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">87</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">瑞祥高級中學</SimpleData>
+					<SimpleData name="設置地址">高雄市前鎮區班超路63號</SimpleData>
+					<SimpleData name="行政區">前鎮區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3244516,22.6014326,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>躍揚車業行三多分店</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">88</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">躍揚車業行三多分店</SimpleData>
+					<SimpleData name="設置地址">高雄市前鎮區三多二路367號</SimpleData>
+					<SimpleData name="行政區">前鎮區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3111301,22.6155425,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>駿揚電動車</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">89</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">駿揚電動車</SimpleData>
+					<SimpleData name="設置地址">高雄市前鎮區武營路195號</SimpleData>
+					<SimpleData name="行政區">前鎮區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3374483,22.61012670000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>本欣電動車</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">90</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">本欣電動車</SimpleData>
+					<SimpleData name="設置地址">高雄市前鎮區崗山西街279號</SimpleData>
+					<SimpleData name="行政區">前鎮區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.327139,22.60445099999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>前鎮區公所</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">91</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">前鎮區公所</SimpleData>
+					<SimpleData name="設置地址">高雄市前鎮區康定路151號2樓</SimpleData>
+					<SimpleData name="行政區">前鎮區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3186688,22.58660220000003,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>美的皇家大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">92</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">美的皇家大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市前鎮區林森三路156號</SimpleData>
+					<SimpleData name="行政區">前鎮區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3088811,22.61376509999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>太普moma大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">93</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">太普moma大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市前鎮區管仲南路362號</SimpleData>
+					<SimpleData name="行政區">前鎮區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3140303,22.6047468,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>勝翔車業</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">94</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">勝翔車業</SimpleData>
+					<SimpleData name="設置地址">高雄市岡山區岡山路192號</SimpleData>
+					<SimpleData name="行政區">岡山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2964061,22.7905837,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>義贊電動車</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">95</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">義贊電動車</SimpleData>
+					<SimpleData name="設置地址">高雄市岡山區岡山路208號</SimpleData>
+					<SimpleData name="行政區">岡山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2963549,22.7909427,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>私立義守大學(校本部)</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">96</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">私立義守大學(校本部)</SimpleData>
+					<SimpleData name="設置地址">高雄市大樹區學城路一段1號</SimpleData>
+					<SimpleData name="行政區">大樹區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.4062334,22.72621260000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>耿昌機車行</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">97</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">耿昌機車行</SimpleData>
+					<SimpleData name="設置地址">高雄市新興區青年一路458號</SimpleData>
+					<SimpleData name="行政區">新興區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.302688,22.620317,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>亨旺機車行-(公共免費)</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">98</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">亨旺機車行-(公共免費)</SimpleData>
+					<SimpleData name="設置地址">高雄市三民區大豐二路362號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3347502,22.64665159999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>富翔機車有限公司(原富鼎)</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">99</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">富翔機車有限公司(原富鼎)</SimpleData>
+					<SimpleData name="設置地址">高雄市前鎮區瑞祥街138號</SimpleData>
+					<SimpleData name="行政區">前鎮區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.328856,22.61048600000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>京城CBD大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">100</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">京城CBD大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市中華一路820號</SimpleData>
+					<SimpleData name="行政區">中華一</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2920927,22.6604105,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>大東藝術中心</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">101</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">大東藝術中心</SimpleData>
+					<SimpleData name="設置地址">高雄市鳳山區光遠路161號</SimpleData>
+					<SimpleData name="行政區">鳳山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3633841,22.6245621,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>鎮北里活動中心</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">102</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">鎮北里活動中心</SimpleData>
+					<SimpleData name="設置地址">高雄市鳳山區鎮北街102號</SimpleData>
+					<SimpleData name="行政區">鳳山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.369163,22.64006390000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>緯城世界觀大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">103</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">緯城世界觀大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市鳳山區西湖街107號</SimpleData>
+					<SimpleData name="行政區">鳳山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3745583,22.6199538,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>東方瑞士大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">104</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">東方瑞士大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市三民區大豐一路111-3號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3302397,22.65613890000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>岡山鐵馬</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">105</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">岡山鐵馬</SimpleData>
+					<SimpleData name="設置地址">高雄市岡山區平和路31號</SimpleData>
+					<SimpleData name="行政區">岡山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2959922,22.79433639999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>竺輪車業</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">106</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">竺輪車業</SimpleData>
+					<SimpleData name="設置地址">高雄市岡山區中山北路 98號</SimpleData>
+					<SimpleData name="行政區">岡山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.298951,22.79546099999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>三元機車行</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">107</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">三元機車行</SimpleData>
+					<SimpleData name="設置地址">高雄市大寮區義和村鳳屏二路294號</SimpleData>
+					<SimpleData name="行政區">大寮區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>121.4557144,24.99592860000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>高雄師範大學</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">108</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">高雄師範大學</SimpleData>
+					<SimpleData name="設置地址">高雄市苓雅區和平一路116號</SimpleData>
+					<SimpleData name="行政區">苓雅區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3212081,22.62591709999996,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>信華車業行</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">109</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">信華車業行</SimpleData>
+					<SimpleData name="設置地址">高雄市楠梓區益群路26號</SimpleData>
+					<SimpleData name="行政區">楠梓區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.29765,22.72403080000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>義興機車行</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">110</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">義興機車行</SimpleData>
+					<SimpleData name="設置地址">高雄市三民區瀋陽街122號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3075323,22.64359160000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>國順機車行</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">111</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">國順機車行</SimpleData>
+					<SimpleData name="設置地址">高雄市三民區興隆街42-1號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3188142,22.64717179999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>順士輪業有限公司</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">112</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">順士輪業有限公司</SimpleData>
+					<SimpleData name="設置地址">高雄市新興區林森一路27號</SimpleData>
+					<SimpleData name="行政區">新興區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3050527,22.62345220000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>誠峰輪業有限公司</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">113</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">誠峰輪業有限公司</SimpleData>
+					<SimpleData name="設置地址">高雄市新興區和平一路263號</SimpleData>
+					<SimpleData name="行政區">新興區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3169571,22.63220619999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>明光機車行</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">114</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">明光機車行</SimpleData>
+					<SimpleData name="設置地址">高雄市鼓山區鼓山三路8-24號</SimpleData>
+					<SimpleData name="行政區">鼓山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2771017,22.64855230000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>富貴祥發大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">115</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">富貴祥發大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市鳳山區文衡路 269號</SimpleData>
+					<SimpleData name="行政區">鳳山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.353901,22.64012380000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>南成機車行</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">116</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">南成機車行</SimpleData>
+					<SimpleData name="設置地址">高雄市苓雅區福安路467號</SimpleData>
+					<SimpleData name="行政區">苓雅區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3244017,22.6284667,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>單車休息站</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">117</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">單車休息站</SimpleData>
+					<SimpleData name="設置地址">高雄市鹽埕區七賢三路1號</SimpleData>
+					<SimpleData name="行政區">鹽埕區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2792113,22.62124610000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>登山里里長服務處</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">118</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">登山里里長服務處</SimpleData>
+					<SimpleData name="設置地址">高雄市鼓山區鼓山一路87號</SimpleData>
+					<SimpleData name="行政區">鼓山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2774738,22.62581539999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>永盛花園廣場大樓</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">119</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">永盛花園廣場大樓</SimpleData>
+					<SimpleData name="設置地址">高雄市岡山區竹圍東街203-1號</SimpleData>
+					<SimpleData name="行政區">岡山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3041765,22.798144,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>全陽機車行</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">120</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">全陽機車行</SimpleData>
+					<SimpleData name="設置地址">高雄市三民區明誠一路372號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.323427,22.66028700000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>東晉機車行</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">121</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">東晉機車行</SimpleData>
+					<SimpleData name="設置地址">高雄市新興區民族二路64號</SimpleData>
+					<SimpleData name="行政區">新興區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.313735,22.63248300000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>先發機車行</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">122</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">先發機車行</SimpleData>
+					<SimpleData name="設置地址">高雄市苓雅區英明路273號</SimpleData>
+					<SimpleData name="行政區">苓雅區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.32353,22.61929819999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>高雄師範大學</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">123</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">高雄師範大學</SimpleData>
+					<SimpleData name="設置地址">高雄市苓雅區和平一路116號</SimpleData>
+					<SimpleData name="行政區">苓雅區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3212081,22.62591709999996,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>高雄師範大學</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">124</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">高雄師範大學</SimpleData>
+					<SimpleData name="設置地址">高雄市苓雅區和平一路116號</SimpleData>
+					<SimpleData name="行政區">苓雅區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3212081,22.62591709999996,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>甲駿機車材料行</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">125</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">甲駿機車材料行</SimpleData>
+					<SimpleData name="設置地址">高雄市前鎮區瑞和街220號</SimpleData>
+					<SimpleData name="行政區">前鎮區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3269292,22.605823,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>上揚機車行</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">126</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">上揚機車行</SimpleData>
+					<SimpleData name="設置地址">高雄市楠梓區常德路273號</SimpleData>
+					<SimpleData name="行政區">楠梓區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3369288,22.73630040000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>竹輪車業</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">127</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">竹輪車業</SimpleData>
+					<SimpleData name="設置地址">高雄市楠梓區加昌路343號</SimpleData>
+					<SimpleData name="行政區">楠梓區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3107262,22.71973779999997,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>高雄師範大學</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">128</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">高雄師範大學</SimpleData>
+					<SimpleData name="設置地址">高雄市燕巢區深中路62號</SimpleData>
+					<SimpleData name="行政區">燕巢區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.4074039,22.78855909999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>高雄女子高級中學(不對外開放)</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">129</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">高雄女子高級中學(不對外開放)</SimpleData>
+					<SimpleData name="設置地址">高雄市前金區五福三路122號</SimpleData>
+					<SimpleData name="行政區">前金區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.292716,22.62093790000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>高雄女子高級中學(不對外開放)</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">130</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">高雄女子高級中學(不對外開放)</SimpleData>
+					<SimpleData name="設置地址">高雄市前金區五福三路122號</SimpleData>
+					<SimpleData name="行政區">前金區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.292716,22.62093790000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>高雄師範大學</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">131</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">高雄師範大學</SimpleData>
+					<SimpleData name="設置地址">高雄市燕巢區深中路62號</SimpleData>
+					<SimpleData name="行政區">燕巢區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.4074039,22.78855909999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>泛亞車業</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">132</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">泛亞車業</SimpleData>
+					<SimpleData name="設置地址">高雄市鼓山區華榮路585號</SimpleData>
+					<SimpleData name="行政區">鼓山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2926857,22.67055389999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>湖山春曉社區</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">133</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">湖山春曉社區</SimpleData>
+					<SimpleData name="設置地址">高雄市鳳山區八德路二段147號</SimpleData>
+					<SimpleData name="行政區">鳳山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.354881,22.64385359999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>新大機車行</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">134</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">新大機車行</SimpleData>
+					<SimpleData name="設置地址">高雄市三民區鼎中路52號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3191759,22.65959059999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>高雄第一科技大學</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">135</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">高雄第一科技大學</SimpleData>
+					<SimpleData name="設置地址">高雄市楠梓區卓越路2號</SimpleData>
+					<SimpleData name="行政區">楠梓區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3295308,22.75208690000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>皇苑逸品苑</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ff7f00ff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_85_85_E9_9B_BB_E7_AB_99_SSSSS">
+					<SimpleData name="Seq">136</SimpleData>
+					<SimpleData name="類別">公共充電站</SimpleData>
+					<SimpleData name="設置地點">皇苑逸品苑</SimpleData>
+					<SimpleData name="設置地址">高雄市鼓山區美術北三路100號</SimpleData>
+					<SimpleData name="行政區">鼓山區</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2892027,22.66286279999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.6.10441"></atom:link>
+	</Folder>
+</Document>
+</kml>

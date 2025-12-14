@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>大學.csv</name>
+	<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.6.10441"></atom:link>
+	<Schema name="%E5%A4%A7%E5%AD%B8" id="S__E5_A4_A7_E5_AD_B8_SSSS">
+		<SimpleField type="string" name="學校名稱"><displayName>&lt;b&gt;學校名稱&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="string" name="地址"><displayName>&lt;b&gt;地址&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="string" name="行政區"><displayName>&lt;b&gt;行政區&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="string" name="學生數"><displayName>&lt;b&gt;學生數&lt;/b&gt;</displayName>
+</SimpleField>
+	</Schema>
+	<Style id="hlightPointStyle">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle_highlight.png</href>
+			</Icon>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>學校名稱</b></td><td>$[%E5%A4%A7%E5%AD%B8/學校名稱]</td></tr>
+  <tr><td><b>地址</b></td><td>$[%E5%A4%A7%E5%AD%B8/地址]</td></tr>
+  <tr><td><b>行政區</b></td><td>$[%E5%A4%A7%E5%AD%B8/行政區]</td></tr>
+  <tr><td><b>學生數</b></td><td>$[%E5%A4%A7%E5%AD%B8/學生數]</td></tr>
+</table>
+]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+			</Icon>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>學校名稱</b></td><td>$[%E5%A4%A7%E5%AD%B8/學校名稱]</td></tr>
+  <tr><td><b>地址</b></td><td>$[%E5%A4%A7%E5%AD%B8/地址]</td></tr>
+  <tr><td><b>行政區</b></td><td>$[%E5%A4%A7%E5%AD%B8/行政區]</td></tr>
+  <tr><td><b>學生數</b></td><td>$[%E5%A4%A7%E5%AD%B8/學生數]</td></tr>
+</table>
+]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="pointStyleMap">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Folder id="layer 0">
+		<name>大學</name>
+		<visibility>0</visibility>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_A4_A7_E5_AD_B8_SSSS">
+					<SimpleData name="學校名稱">國立中山大學</SimpleData>
+					<SimpleData name="地址">高雄市鼓山區蓮海路70號</SimpleData>
+					<SimpleData name="行政區">鼓山區</SimpleData>
+					<SimpleData name="學生數">10296</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2655603,22.62668549999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_A4_A7_E5_AD_B8_SSSS">
+					<SimpleData name="學校名稱">國立高雄師範大學</SimpleData>
+					<SimpleData name="地址">高雄市苓雅區和平一路116號</SimpleData>
+					<SimpleData name="行政區">苓雅區</SimpleData>
+					<SimpleData name="學生數">7219</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3196547,22.62677859999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_A4_A7_E5_AD_B8_SSSS">
+					<SimpleData name="學校名稱">國立高雄大學</SimpleData>
+					<SimpleData name="地址">高雄市楠梓區高雄大學路700號</SimpleData>
+					<SimpleData name="行政區">楠梓區</SimpleData>
+					<SimpleData name="學生數">5986</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.286878,22.732782,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_A4_A7_E5_AD_B8_SSSS">
+					<SimpleData name="學校名稱">國立高雄餐旅大學</SimpleData>
+					<SimpleData name="地址">高雄市小港區松和路1號</SimpleData>
+					<SimpleData name="行政區">小港區</SimpleData>
+					<SimpleData name="學生數">4929</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3716526,22.56570840000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_A4_A7_E5_AD_B8_SSSS">
+					<SimpleData name="學校名稱">國立高雄科技大學</SimpleData>
+					<SimpleData name="地址">高雄市三民區建工路415號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+					<SimpleData name="學生數">27438</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3274705,22.64776240000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_A4_A7_E5_AD_B8_SSSS">
+					<SimpleData name="學校名稱">義守大學</SimpleData>
+					<SimpleData name="地址">高雄市大樹區學城路1段1號</SimpleData>
+					<SimpleData name="行政區">大樹區</SimpleData>
+					<SimpleData name="學生數">11131</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.4052917,22.72463020000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_A4_A7_E5_AD_B8_SSSS">
+					<SimpleData name="學校名稱">高雄醫學大學</SimpleData>
+					<SimpleData name="地址">高雄市三民區十全一路100號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+					<SimpleData name="學生數">6518</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3094079999999,22.6454914,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_A4_A7_E5_AD_B8_SSSS">
+					<SimpleData name="學校名稱">樹德科技大學</SimpleData>
+					<SimpleData name="地址">高雄市燕巢區橫山路59號</SimpleData>
+					<SimpleData name="行政區">燕巢區</SimpleData>
+					<SimpleData name="學生數">9131</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3762017,22.76035599999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_A4_A7_E5_AD_B8_SSSS">
+					<SimpleData name="學校名稱">輔英科技大學</SimpleData>
+					<SimpleData name="地址">高雄市大寮區進學路151號</SimpleData>
+					<SimpleData name="行政區">大寮區</SimpleData>
+					<SimpleData name="學生數">9098</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.391234,22.60388080000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_A4_A7_E5_AD_B8_SSSS">
+					<SimpleData name="學校名稱">正修學校財團法人正修科技大學</SimpleData>
+					<SimpleData name="地址">高雄市鳥松區澄清路840號</SimpleData>
+					<SimpleData name="行政區">鳥松區</SimpleData>
+					<SimpleData name="學生數">16767</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3487152,22.64872990000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_A4_A7_E5_AD_B8_SSSS">
+					<SimpleData name="學校名稱">台鋼學校財團法人台鋼科技大學</SimpleData>
+					<SimpleData name="地址">高雄市路竹區中山路1821號</SimpleData>
+					<SimpleData name="行政區">路竹區</SimpleData>
+					<SimpleData name="學生數">2105</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.2669574,22.83964779999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_A4_A7_E5_AD_B8_SSSS">
+					<SimpleData name="學校名稱">文藻學校財團法人文藻外語大學</SimpleData>
+					<SimpleData name="地址">高雄市三民區民族一路900號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+					<SimpleData name="學生數">7930</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3181897,22.6701851,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_A4_A7_E5_AD_B8_SSSS">
+					<SimpleData name="學校名稱">樹人醫護管理專科學校</SimpleData>
+					<SimpleData name="地址">高雄市路竹區環球路452號</SimpleData>
+					<SimpleData name="行政區">路竹區</SimpleData>
+					<SimpleData name="學生數">7279</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.26209,22.88243410000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S__E5_A4_A7_E5_AD_B8_SSSS">
+					<SimpleData name="學校名稱">育英醫護管理專科學校</SimpleData>
+					<SimpleData name="地址">高雄市三民區大昌二路420巷15號</SimpleData>
+					<SimpleData name="行政區">三民區</SimpleData>
+					<SimpleData name="學生數">1991</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>120.3328366,22.6495736,0</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>
